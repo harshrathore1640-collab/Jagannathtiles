@@ -71,6 +71,7 @@
             position: relative;
             pointer-events: auto;
         }
+    section h2 {text-align:center; text-wrap:balance; width:100%;} section h2 + p {text-align:center;} section {scroll-margin-top:80px;} section h2 {margin-left:auto;margin-right:auto;} #home {min-height: min(900px,100svh);} @media(max-width:640px){#home .relative.z-10{padding-top:65px;padding-bottom:65px;} #home h1{font-size:2.4rem;}}
     </style>
 </head>
 <body class="bg-warmWhite text-deepCharcoal antialiased selection:bg-premiumGold selection:text-white">
@@ -152,25 +153,11 @@
 
     <!-- Hero Section -->
     <section id="home" class="relative min-h-screen pt-20 flex items-center justify-center overflow-hidden bg-brandBlack">
-        <!-- Slider Backgrounds -->
-        <div class="absolute inset-0 z-0">
-            <!-- Slide 1 -->
-            <div class="hero-slide active absolute inset-0 bg-cover bg-center transform scale-105 transition-transform duration-1000" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1920&auto=format&fit=crop');">
-                <div class="absolute inset-0 bg-gradient-to-r from-brandBlack/95 via-brandBlack/75 to-transparent"></div>
-            </div>
-            <!-- Slide 2 -->
-            <div class="hero-slide absolute inset-0 bg-cover bg-center transform scale-105 transition-transform duration-1000" style="background-image: url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=1920&auto=format&fit=crop');">
-                <div class="absolute inset-0 bg-gradient-to-r from-brandBlack/95 via-brandBlack/75 to-transparent"></div>
-            </div>
-            <!-- Slide 3 -->
-            <div class="hero-slide absolute inset-0 bg-cover bg-center transform scale-105 transition-transform duration-1000" style="background-image: url('https://images.unsplash.com/photo-1590381105924-c72589b9ef3f?q=80&w=1920&auto=format&fit=crop');">
-                <div class="absolute inset-0 bg-gradient-to-r from-brandBlack/95 via-brandBlack/75 to-transparent"></div>
-            </div>
-        </div>
-
+        <!-- Showroom Background -->
+        <div class="absolute inset-0 z-0" style="background:linear-gradient(90deg,rgba(20,20,20,.72),rgba(20,20,20,.48)),url('https://commons.wikimedia.org/wiki/Special:FilePath/Design_Tiles_Showroom.jpg?width=1920') center/cover no-repeat;"></div>
         <!-- Hero Content -->
         <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full text-warmWhite">
-            <div class="max-w-2xl">
+            <div class="max-w-3xl mx-auto text-center">
                 <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-premiumGold/20 border border-premiumGold/50 text-premiumGold text-xs font-semibold tracking-wider uppercase mb-6">
                     <i class="fa-solid fa-gem"></i> Premium Gwalior Showroom
                 </div>
@@ -180,7 +167,7 @@
                 <p class="text-base sm:text-lg text-ivory/80 mb-8 font-sans leading-relaxed">
                     Discover premium tiles, elegant marble, and durable granite for modern homes, architectural projects, and commercial spaces at Jagannath Tiles, Gwalior.
                 </p>
-                <div class="flex flex-wrap items-center gap-4 mb-12">
+                <div class="flex flex-wrap items-center justify-center gap-4 mb-12">
                     <a href="#tiles" class="bg-premiumGold hover:bg-premiumGold/90 text-brandBlack font-bold px-8 py-4 rounded-xl shadow-lg transition-all transform hover:-translate-y-0.5">
                         Explore Collections
                     </a>
@@ -189,7 +176,7 @@
                     </a>
                 </div>
                 <!-- Trust Highlight -->
-                <div class="pt-6 border-t border-white/15 flex flex-wrap items-center gap-6 text-xs sm:text-sm text-ivory/80 font-medium">
+                <div class="pt-6 border-t border-white/15 flex flex-wrap items-center justify-center gap-6 text-xs sm:text-sm text-ivory/80 font-medium">
                     <div class="flex items-center gap-2">
                         <i class="fa-solid fa-check text-premiumGold"></i> Premium Tiles
                     </div>
@@ -203,28 +190,15 @@
             </div>
         </div>
 
-        <!-- Slider Controls -->
-        <div class="absolute bottom-8 right-8 z-20 flex items-center gap-3">
-            <button id="prev-slide" aria-label="Previous Slide" class="w-12 h-12 rounded-full bg-black/50 hover:bg-premiumGold hover:text-brandBlack text-white border border-white/20 flex items-center justify-center transition-all">
-                <i class="fa-solid fa-arrow-left"></i>
-            </button>
-            <div id="slide-indicators" class="flex items-center gap-2 px-2">
-                <span class="w-8 h-2 rounded-full bg-premiumGold transition-all cursor-pointer" data-slide="0"></span>
-                <span class="w-2 h-2 rounded-full bg-white/50 transition-all cursor-pointer" data-slide="1"></span>
-                <span class="w-2 h-2 rounded-full bg-white/50 transition-all cursor-pointer" data-slide="2"></span>
-            </div>
-            <button id="next-slide" aria-label="Next Slide" class="w-12 h-12 rounded-full bg-black/50 hover:bg-premiumGold hover:text-brandBlack text-white border border-white/20 flex items-center justify-center transition-all">
-                <i class="fa-solid fa-arrow-right"></i>
-            </button>
-        </div>
+        <a class="absolute bottom-3 right-4 z-20 text-white text-xs underline" href="https://commons.wikimedia.org/wiki/File:Design_Tiles_Showroom.jpg" target="_blank" rel="noopener">Illustrative showroom photo: Design Tiles · CC BY-SA 4.0</a>
     </section>
 
     <!-- Product Category Showcase Section -->
     <section class="py-24 bg-ivory">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
+            <div class="text-center max-w-3xl mx-auto mb-16 text-center">
                 <span class="text-premiumGold font-semibold uppercase tracking-widest text-xs mb-3 block">Curated Categories</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandBlack mb-4">Explore Our Surface Categories</h2>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandBlack mb-4 text-center">Explore Our Surface Categories</h2>
                 <p class="text-secondaryText text-sm sm:text-base">Handpicked architectural floor finishes, wall tiles, natural marble, and durable granite surfaces.</p>
             </div>
 
@@ -370,7 +344,7 @@
                 <!-- Right Content -->
                 <div>
                     <span class="text-premiumGold font-semibold uppercase tracking-widest text-xs mb-3 block">About Jagannath Tiles</span>
-                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandBlack mb-6 leading-tight">Beautiful Surfaces. Exceptional Spaces.</h2>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandBlack mb-6 leading-tight text-center">Beautiful Surfaces. Exceptional Spaces.</h2>
                     <p class="text-secondaryText text-base mb-6 leading-relaxed">
                         Jagannath Tiles offers customers a destination to explore tiles, marble, and granite for a wide range of interior and architectural requirements. From stylish residential flooring to sophisticated commercial surfaces, discover materials that complement your design vision and project needs.
                     </p>
@@ -407,9 +381,9 @@
     <!-- Premium Tiles Collection Section -->
     <section id="tiles" class="py-24 bg-beigeAccent/20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-12">
+            <div class="text-center max-w-3xl mx-auto mb-12 text-center">
                 <span class="text-premiumGold font-semibold uppercase tracking-widest text-xs mb-3 block">Surface Innovations</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandBlack mb-4">Tiles That Bring Your Vision to Life</h2>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandBlack mb-4 text-center">Tiles That Bring Your Vision to Life</h2>
                 <p class="text-secondaryText text-sm sm:text-base">Filter through our extensive variety of gloss, matte, porcelain, marble-look, and decorative ceramic tile selections.</p>
             </div>
 
@@ -554,7 +528,7 @@
             <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
                 <div>
                     <span class="text-premiumGold font-semibold uppercase tracking-widest text-xs mb-3 block">Luxury Natural Stone</span>
-                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandBlack">The Natural Elegance of Marble</h2>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandBlack text-center">The Natural Elegance of Marble</h2>
                 </div>
                 <p class="text-secondaryText text-sm max-w-md mt-4 md:mt-0">
                     Explore diverse natural stone selections featuring striking natural veining, polished finishes, and timeless elegance for premium interiors.
@@ -632,7 +606,7 @@
             <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
                 <div>
                     <span class="text-premiumGold font-semibold uppercase tracking-widest text-xs mb-3 block">Durable Natural Stone</span>
-                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandBlack">Granite Surfaces Made for Lasting Impressions</h2>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandBlack text-center">Granite Surfaces Made for Lasting Impressions</h2>
                 </div>
                 <p class="text-secondaryText text-sm max-w-md mt-4 md:mt-0">
                     Discover high-strength black, grey, white, and speckled granite slabs crafted for kitchen countertops, staircases, and robust flooring.
@@ -707,9 +681,9 @@
     <!-- Applications and Interior Inspiration Section -->
     <section id="applications" class="py-24 bg-warmWhite">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
+            <div class="text-center max-w-3xl mx-auto mb-16 text-center">
                 <span class="text-premiumGold font-semibold uppercase tracking-widest text-xs mb-3 block">Architectural Ideas</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandBlack mb-4">Applications & Interior Inspiration</h2>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandBlack mb-4 text-center">Applications & Interior Inspiration</h2>
                 <p class="text-secondaryText text-sm sm:text-base">Explore realistic examples of how our tiles, marble, and granite transform living rooms, kitchens, bathrooms, and commercial spaces.</p>
             </div>
 
@@ -746,9 +720,9 @@
     <!-- Why Choose Jagannath Tiles Section -->
     <section class="py-24 bg-ivory border-t border-beigeAccent/50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
+            <div class="text-center max-w-3xl mx-auto mb-16 text-center">
                 <span class="text-premiumGold font-semibold uppercase tracking-widest text-xs mb-3 block">Our Commitment</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandBlack mb-4">Why Choose Jagannath Tiles</h2>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandBlack mb-4 text-center">Why Choose Jagannath Tiles</h2>
                 <p class="text-secondaryText text-sm sm:text-base">Dedicated to offering superior surfaces, authentic stone selections, and expert guidance for your projects in Gwalior.</p>
             </div>
 
@@ -817,7 +791,7 @@
             <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
                 <div>
                     <span class="text-premiumGold font-semibold uppercase tracking-widest text-xs mb-3 block">Design Catalogue</span>
-                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandBlack">Featured Collections</h2>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandBlack text-center">Featured Collections</h2>
                 </div>
                 <p class="text-secondaryText text-sm max-w-md mt-4 md:mt-0">
                     Hand-curated combinations of white surfaces, beige tiles, black granite, and natural marble designed for harmonious interior styling.
@@ -874,9 +848,9 @@
     <!-- Product Gallery and Showroom Inspiration with Lightbox -->
     <section id="gallery" class="py-24 bg-ivory border-t border-beigeAccent/50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
+            <div class="text-center max-w-3xl mx-auto mb-16 text-center">
                 <span class="text-premiumGold font-semibold uppercase tracking-widest text-xs mb-3 block">Visual Showcase</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandBlack mb-4">Product Gallery & Showroom Inspiration</h2>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandBlack mb-4 text-center">Product Gallery & Showroom Inspiration</h2>
                 <p class="text-secondaryText text-sm sm:text-base">Click any image to open the high-resolution lightbox view and explore our marble, granite, and tile displays in detail.</p>
             </div>
 
@@ -943,9 +917,9 @@
     <section class="py-24 bg-warmWhite">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="bg-ivory rounded-3xl p-8 sm:p-12 shadow-xl border border-beigeAccent">
-                <div class="text-center max-w-2xl mx-auto mb-12">
+                <div class="text-center max-w-2xl mx-auto mb-12 text-center">
                     <span class="text-premiumGold font-semibold uppercase tracking-widest text-xs mb-3 block">Get in Touch</span>
-                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandBlack mb-4">Customer Enquiry Form</h2>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandBlack mb-4 text-center">Customer Enquiry Form</h2>
                     <p class="text-secondaryText text-sm">Fill out your requirements below, and our team will connect with you promptly via WhatsApp.</p>
                 </div>
 
@@ -1004,9 +978,9 @@
     <!-- FAQ Accordion Section -->
     <section class="py-24 bg-ivory border-t border-beigeAccent/50">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-16">
+            <div class="text-center max-w-2xl mx-auto mb-16 text-center">
                 <span class="text-premiumGold font-semibold uppercase tracking-widest text-xs mb-3 block">Common Questions</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandBlack mb-4">Frequently Asked Questions</h2>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandBlack mb-4 text-center">Frequently Asked Questions</h2>
                 <p class="text-secondaryText text-sm">Find answers regarding our tiles, marble, granite, showroom visits, and enquiry procedures.</p>
             </div>
 
@@ -1132,7 +1106,7 @@
                 <!-- Contact Information -->
                 <div>
                     <span class="text-premiumGold font-semibold uppercase tracking-widest text-xs mb-3 block">Reach Out</span>
-                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandBlack mb-6">Visit Our Showroom</h2>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandBlack mb-6 text-center">Visit Our Showroom</h2>
                     <p class="text-secondaryText text-base mb-8 leading-relaxed">
                         We invite architects, interior designers, contractors, and homeowners to visit our Gwalior showroom to inspect natural stone textures and tile finishes first-hand.
                     </p>
@@ -1327,70 +1301,6 @@
                 mobileMenu.classList.add('hidden');
             });
         });
-
-        // Hero Slider Logic
-        const slides = document.querySelectorAll('.hero-slide');
-        const indicators = document.querySelectorAll('[data-slide]');
-        const prevBtn = document.getElementById('prev-slide');
-        const nextBtn = document.getElementById('next-slide');
-        let currentSlide = 0;
-        let slideInterval;
-
-        function showSlide(index) {
-            slides.forEach((slide, i) => {
-                slide.classList.remove('active');
-                if(indicators[i]) {
-                    indicators[i].classList.remove('w-8', 'bg-premiumGold');
-                    indicators[i].classList.add('w-2', 'bg-white/50');
-                }
-            });
-            slides[index].classList.add('active');
-            if(indicators[index]) {
-                indicators[index].classList.remove('w-2', 'bg-white/50');
-                indicators[index].classList.add('w-8', 'bg-premiumGold');
-            }
-            currentSlide = index;
-        }
-
-        function nextSlideFunc() {
-            let next = (currentSlide + 1) % slides.length;
-            showSlide(next);
-        }
-
-        function prevSlideFunc() {
-            let prev = (currentSlide - 1 + slides.length) % slides.length;
-            showSlide(prev);
-        }
-
-        if(nextBtn && prevBtn) {
-            nextBtn.addEventListener('click', () => {
-                nextSlideFunc();
-                resetTimer();
-            });
-            prevBtn.addEventListener('click', () => {
-                prevSlideFunc();
-                resetTimer();
-            });
-        }
-
-        indicators.forEach(ind => {
-            ind.addEventListener('click', (e) => {
-                let idx = parseInt(e.target.getAttribute('data-slide'));
-                showSlide(idx);
-                resetTimer();
-            });
-        });
-
-        function startTimer() {
-            slideInterval = setInterval(nextSlideFunc, 6000);
-        }
-
-        function resetTimer() {
-            clearInterval(slideInterval);
-            startTimer();
-        }
-
-        startTimer();
 
         // Tile Category Filtering
         const filterBtns = document.querySelectorAll('.tile-filter-btn');
